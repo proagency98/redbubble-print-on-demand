@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+pod/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos temporales del proyecto
+FSRCNN_x4.pb
+debug_*.txt
+*.log
+
+# Sesiones y credenciales
+redbubble_session.json
+*.session
+.env
+
+# Diseños en raíz (solo mantener en image-generator/diseños_4k/)
+/diseños_4k/
+/diseños_listos/
+
+# Permitir los diseños en la carpeta correcta
+!/image-generator/diseños_4k/
+!/image-generator/diseños_4k/*.png
+
+# Archivos de sistema
+Thumbs.db
